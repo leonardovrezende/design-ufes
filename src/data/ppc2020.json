@@ -1,0 +1,4536 @@
+{
+  "meta": {
+    "sourceUrl": "https://design.ufes.br/organizacao-curricular-ppc-2020",
+    "pdfUrl": "https://design.ufes.br/sites/design.ufes.br/files/field/anexo/ppc_design_2020_15mar2026_0.pdf",
+    "pdfUpdatedAt": "2026-03-14",
+    "extractedAt": "2026-12-30",
+    "notes": [
+      "Dados extraídos diretamente do PDF oficial do PPC 2020 (versão atualizada em 14/03/2026, 225 páginas, código do curso 9501).",
+      "Os 9 Eixos Temáticos seguem a seção 2.1 (pp. 20–21) do PDF oficial. Os Eixos são agrupamentos orientadores de afinidade e não constam no Histórico Escolar nem no Diploma (p. 22).",
+      "Disciplinas profissionalizantes incorporadas após a redação inicial da lista textual (como Projeto Expográfico 1–3, Manualidades, Sistemas de Identidade Visual 1–3 e a série revisada de Design Educacional) são sinalizadas com o selo de vinculação inferida pela ementa.",
+      "Quatro disciplinas apresentam pré-requisitos de códigos ausentes da tabela ativa de mar/2026 (FTA15229, DDI17602, DDI17604 e DAV13894), e dois títulos aparecem sob códigos duplicados (DDI15306/DDI17014 e FTA15221/AID10522). Esses casos são mantidos fielmente e avisados na ficha individual."
+    ]
+  },
+  "rules": {
+    "courseCode": "9501",
+    "courseName": "Design (Bacharelado)",
+    "ppcVersion": "2020",
+    "pdfUpdatedAt": "14/03/2026",
+    "totalHours": 2400,
+    "minYears": 4,
+    "maxYears": 5.5,
+    "minSemesterHours": 60,
+    "maxSemesterHours": 420,
+    "basicCycleGateHours": 900,
+    "blocks": {
+      "ciclo_basico": {
+        "label": "Ciclo Básico (Obrigatórias)",
+        "requiredHours": 1200,
+        "mandatory": true
+      },
+      "profissionalizante": {
+        "label": "Optativas Profissionalizantes",
+        "requiredHours": 540,
+        "mandatory": false
+      },
+      "transversal": {
+        "label": "Formação Transversal",
+        "requiredHours": 240,
+        "mandatory": false
+      },
+      "extensao_pic": {
+        "label": "Extensão — PIC 1 a 4",
+        "requiredHours": 240,
+        "mandatory": true
+      },
+      "atividades_complementares": {
+        "label": "Atividades Complementares",
+        "requiredHours": 180,
+        "mandatory": true
+      }
+    },
+    "tccHours": 0,
+    "mandatoryInternshipHours": 0
+  },
+  "axes": [
+    {
+      "id": "imagem",
+      "code": "01",
+      "name": "Imagem",
+      "shortName": "Imagem",
+      "description": "Semiótica, fotografia, cinema, animação e linguagem audiovisual.",
+      "color": "#9B2C2C"
+    },
+    {
+      "id": "interacao",
+      "code": "02",
+      "name": "Design de Interação",
+      "shortName": "Interação",
+      "description": "Interfaces interativas, jogos digitais, computação física, som, acessibilidade e sistemas.",
+      "color": "#1D4ED8"
+    },
+    {
+      "id": "informacao",
+      "code": "03",
+      "name": "Design de Informação",
+      "shortName": "Informação",
+      "description": "Visualização de dados, ciência de dados, sistemas interativos, espaço construído e expografia.",
+      "color": "#0F766E"
+    },
+    {
+      "id": "gestao",
+      "code": "04",
+      "name": "Desenvolvimento e Gestão",
+      "shortName": "Gestão",
+      "description": "Inovação, design de serviços, arranjos produtivos locais (APL), empreendedorismo e propriedade intelectual.",
+      "color": "#B45309"
+    },
+    {
+      "id": "grafico",
+      "code": "05",
+      "name": "Design Gráfico",
+      "shortName": "Gráfico",
+      "description": "Identidade visual, tipografia, editorial, embalagem, produção gráfica, ilustração, quadrinhos e jogos de mesa.",
+      "color": "#111827"
+    },
+    {
+      "id": "teoria",
+      "code": "06",
+      "name": "Teoria, História e Crítica",
+      "shortName": "Teoria & Crítica",
+      "description": "Cognição, psicologia, história e memória gráfica, cultura material, museologia, metodologia e ética.",
+      "color": "#6D28D9"
+    },
+    {
+      "id": "produtos",
+      "code": "07",
+      "name": "Design de Produtos",
+      "shortName": "Produtos",
+      "description": "Materiais, processos de fabricação, fabricação digital, mobiliário, ciclo de vida e manualidades.",
+      "color": "#15803D"
+    },
+    {
+      "id": "educacao",
+      "code": "08",
+      "name": "Design e Educação",
+      "shortName": "Educação",
+      "description": "Design educacional, design instrucional, mídias educativas e ações pedagógicas.",
+      "color": "#0369A1"
+    },
+    {
+      "id": "moda",
+      "code": "09",
+      "name": "Vestuário, Têxtil e Moda",
+      "shortName": "Moda & Têxtil",
+      "description": "Projeto de coleção de moda, têxteis, fibras e fios.",
+      "color": "#BE185D"
+    }
+  ],
+  "courses": [
+    {
+      "code": "DDI15175",
+      "name": "Composição",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 1,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aspectos conceituais, fisiológicos e culturais da imagem. A imagem e o processo cognitivo humano: percepção, memória e produto. Os modos de compor imagens ao longo da história e suas características. Aspectos conceituais, técnicos e estéticos de composição visual. Os suportes das imagens e suas características de visualização. Composição: enquadramento, contrastes, ritmo, equilíbrio, planos, direção, movimento etc."
+    },
+    {
+      "code": "DAV13858",
+      "name": "Desenho de Observação",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 1,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 60,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "O desenho na arte: conceitos e usos. O desenho como representação, expressão e construção. Materiais e suportes do desenho. Elementos estruturais e expressivos constitutivos do desenho. Forma e estrutura dos objetos e dos espaços visíveis. O olhar e a prática da observação no desenho. Introdução à perspectiva para observação e representação."
+    },
+    {
+      "code": "DDI15174",
+      "name": "Cor e Percepção",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 1,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aspectos físicos e perceptivos da cor e teorias desenvolvidas sobre a cor. Psicologia e percepção visual da cor. Aspectos cromáticos e de expressão visual no projeto de criação. A cor e o olhar."
+    },
+    {
+      "code": "DDI15173",
+      "name": "Teoria do Design",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 1,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo da constituição histórica dos fundamentos teóricos da prática profissional culta do design. O estabelecimento da noção de design. Estudos de caso com ênfase em projeto revisão panorâmica das diferentes razões e fundamentos das práticas de design em diferentes momentos históricos: geração de exclusividade em termos estéticos, funcionais ou simbólicos; ampliação do valor de troca e da lucratividade; gestão de projeto no contexto da produção artesanal e do industrialismo, da produtividade e da reprodutibilidade; promoção da sustentabilidade e da proteção ao meio-ambiente e da reciclagem; atendimento ao valor de uso, em termos da singularidade do usuário e em termos da especificidade do público-alvo; ética, design universal e direitos humanos. Estudos de caso com ênfase em produtos, artefatos e sistemas - revisão panorâmica dos diferentes efeitos sociais oriundos dos projetos originados no âmbito do design em diferentes momentos históricos: diferenciação social: consumo de luxo, consumo popular ; diferenciação de gênero; diferenciação étnico-racial; diferenciação cultural (nacionalismos e regionalismos); diferenciação política; diferenciação etária; valorização simbólica de portadores de deficiência."
+    },
+    {
+      "code": "DDI15176",
+      "name": "Design Computacional",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 1,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Relações entre Pensamento Computacional e Design. Princípios da Computação aplicados às Artes, Design e Arquitetura. Computação Criativa."
+    },
+    {
+      "code": "DDI15179",
+      "name": "Fotografia",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15174",
+        "DDI15175"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aspectos conceituais e históricos da fotografia. Manejo de câmera e equipamentos fotográficos. Exercícios de composição, exposição, edição e processamento de imagem. Tratamentos para impressão. Formatos digitais."
+    },
+    {
+      "code": "DDI15177",
+      "name": "Expressão e Representação Gráfica",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15174"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceituação e características da comunicação visual. Meios e métodos de expressão e representação gráfica. Aspectos estéticos, significantes e funcionais de representação gráfica para concepção e desenvolvimento de projetos de design."
+    },
+    {
+      "code": "DDI15178",
+      "name": "Tipografia",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História e análise da linguagem verbal escrita. História da tipografia. Estudo e análise de famílias tipográficas. Análise de peças gráficas. Articulação da linguagem visual com o uso de tipos."
+    },
+    {
+      "code": "DTA13857",
+      "name": "Modernismo e Vanguardas",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Vertentes artísticas do século XX: do Fauvismo ao Expressionismo Abstrato"
+    },
+    {
+      "code": "CSO00184",
+      "name": "Introdução a Antropologia",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Ciências Sociais",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução ao objeto e aos métodos da Antropologia e abordagem preliminar das seus temas básicos."
+    },
+    {
+      "code": "DDI15183",
+      "name": "Vídeo",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 3,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 30,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15179"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Linguagem e estética do vídeo; videoarte; imagem audiovisual: enquadramento, composição, planos, ângulos e movimentos de câmara; edição; experimentação em vídeo."
+    },
+    {
+      "code": "DDI15182",
+      "name": "Design da Informação",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 3,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15176",
+        "DDI15178"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Design da Informação: conceituação, contextualização na área do design; atualização de abrangência e uso; percepção visual; sistemas de informação: aspectos sintáticos, semânticos e pragmáticos."
+    },
+    {
+      "code": "DDI15181",
+      "name": "História do Design",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 3,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Design e cultura material. Movimentos precursores, história e relação do design com o contexto socioeconômico e cultural. Principais escolas de design. Tecnologias computacionais e o futuro do design. História e cultura afrobrasileira, africana e indígena. Design no Brasil."
+    },
+    {
+      "code": "DDI15180",
+      "name": "Forma, Função e Materiais",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 3,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A materialização da ideia. A constituição da forma e da função a partir do estudo dos materiais. Os materiais, o designer e suas características. Impactos socioambientais. Produção de imagens e formas bi e tri dimensionais. Imagens produzidas por meio de habilidade manual e as imagens técnicas."
+    },
+    {
+      "code": "CIV03944",
+      "name": "Desenho Técnico",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 3,
+      "department": "Departamento de Engenharia Civil",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Morfologia geométrica. Aplicações gráficas: Retas(perpendicularismo; paralelismo; divisão e proporções gráficas); ângulos ( divisão e transporte); circunferência: divisão(Bion ou Rinaldini); tangentes, polígonos. Normalização ABNT. Sistemas de projeções. Vistas ortográficas. Perspectivas Isométrica e Cavaleira. Cortes e Seções."
+    },
+    {
+      "code": "DDI15184",
+      "name": "Semiótica das Mediações 1",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 4,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15182"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Apresentação dos conceitos fundamentais da Semiótica Peirceana e sua utilização como referencial teórico para análise de linguagem. Introdução às correntes semióticas européia e russa. Apresentação dos conceitos fundamentais da Semiótica de Peirce: categorias fenomenológicas, signo, tipos de signos. Experimentações a partir da aplicação da teoria peirceana no projeto e desenvolvimento de produtos de design."
+    },
+    {
+      "code": "DDI15188",
+      "name": "Metodologia de Pesquisa",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 4,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15173",
+        "DDI15182"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução à Pesquisa Científica. Compreender o processo de construção da pesquisa científica e expor conceitos, elementos e definições básicas. Planejamento de um Projeto de Pesquisa. As Fontes e a Coleta de Dados. Análise de Dados e Normalização de Trabalhos Acadêmicos."
+    },
+    {
+      "code": "DDI15185",
+      "name": "Projeto Básico",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 4,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15182",
+        "DDI15173"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Diagnóstico e identificação de contextos de projeto. Levantamento de dados. Conceituação. Desenvolvimento estético, funcional e simbólico. Experimentação. Observação de uso."
+    },
+    {
+      "code": "CSO00176",
+      "name": "Sociologia Geral",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 4,
+      "department": "Departamento de Ciências Sociais",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "As condições históricas do surgimento da sociologia. A revolução industrial, a revolução francesa e a situação intelectual. A Sociologia como ciência. O objeto da sociologia, a identidade sujeito- objeto, a diversidade de abordagens, as abordagens como sistematização de visões de mundo, os princípios de integração e contradição. Sociologia da Sociedade Brasileira."
+    },
+    {
+      "code": "DDI15186",
+      "name": "Ergonomia",
+      "block": "ciclo_basico",
+      "mandatory": true,
+      "recommendedPeriod": 4,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução à ergonomia: aspectos históricos e conceituais. Ergonomia física, cognitiva e organizacional. A cognição humana e suas implicações para os sistemas ergonômicos. Métodos e técnicas de avaliação ergonômica."
+    },
+    {
+      "code": "DDI15592",
+      "name": "Monitoria em Design Computacional",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 2,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15176"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Didática do pensamento computacional para designers. Elaboração e avaliação de algoritmos."
+    },
+    {
+      "code": "DDI15582",
+      "name": "Cognição e Ecologia do Uso",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Pragmatismo, naturalismo e fenomenologia do uso. Críticas ao cognitivismo, computacionalismo, representacionalismo, mentalismo e seus impactos nos modelos de usuário. Relações entre filosofias não ocidentais e o ciclo ação-percepção. Psicologia Ecológica e os 4Es da cognição: enativa, estendida, incorporada e situada. Ecologia do Uso."
+    },
+    {
+      "code": "DDI15583",
+      "name": "Cultura, Design e Materialidade",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Conceitos de cultura, cultura material e suas formas de expressão. Dinâmica da produção e consumo da cultura material na contemporaneidade e suas relações com a identidade e a diversidade cultural. A participação do Design na produção da cultura material no contexto brasileiro, destacando o emprego de materiais, técnicas e linguagens. Procedimentos de pesquisa e de projeto em Design com o enfoque da cultura material. A produção do artesanato."
+    },
+    {
+      "code": "DDI15585",
+      "name": "Design de Jogos de Mesa",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "História, conceituação e características dos jogos de mesa. Aspectos cognitivos, estéticos e socioculturais dos jogos. Gêneros e mecânicas dos jogos. Relações entre o jogador, a interface, a jogabilidade e a imersão. O design como processo de geração, concepção, articulação e criação de jogos de mesa."
+    },
+    {
+      "code": "DDI15586",
+      "name": "Design de Jogos Digitais",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "História, conceituação e características dos jogos digitais. Aspectos cognitivos, estéticos e socioculturais dos jogos. Gêneros e mecânicas dos jogos. Relações entre o jogador, a interface, a jogabilidade e a imersão. O design como processo de geração, concepção, articulação e criação de jogos digitais."
+    },
+    {
+      "code": "DDI15587",
+      "name": "Design e Quadrinhos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15177"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Estudo da narrativa gráfica sequencial. Identificação dos fundamentos da linguagem dos quadrinhos e elementos do design gráfico que propiciem o entendimento e o desenvolvimento de projetos de histórias em quadrinhos."
+    },
+    {
+      "code": "DDI15588",
+      "name": "Ilustração e Mídias Digitais",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15177"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Estudo da ilustração como parte de um projeto de mídia digital. Concepção e desenvolvimento de projetos de ilustração. Estudo da ilustração e seu lugar no design. O design como processo de concepção e produção de ilustrações para mídias digitais."
+    },
+    {
+      "code": "DDI15589",
+      "name": "Ilustração e Mídias Impressas",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15177"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Aspectos estéticos, significantes e funcionais da ilustração. Concepção e desenvolvimento de projetos de ilustração. Estudo da ilustração como parte de um projeto gráfico. Estudo da ilustração e seu lugar no design. O design como processo de concepção e produção de ilustrações para mídias impressas."
+    },
+    {
+      "code": "DDI15591",
+      "name": "Memória Gráfica Brasileira",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Conceituação do campo da memória gráfica brasileira. Memória, história, cultura material, artefatos gráficos, efêmeros, história do design e identidade brasileira. Estudos de caso."
+    },
+    {
+      "code": "DDI15593",
+      "name": "Processos de Fabricação",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Os materiais e os processos de fabricação. As tipologias dos processos de fabricação. Aplicações mais comuns. Insustentabilidade e sustentabilidade dos processos produtivos. Visitas técnicas aos fabricantes e fornecedores."
+    },
+    {
+      "code": "DDI15594",
+      "name": "Prototipação e Computação Física",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15176"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Conceitos de design de interação – design de interface, computação física; computação ubíqua; plataformas de hardware e software aplicadas a design e artes (e.g. Arduino ou similares), descrição de funcionalidades; conceitos de entradas e saídas digitais e analógicas; sensores e atuadores; transmissão de dados."
+    },
+    {
+      "code": "DDI15595",
+      "name": "Tópicos Especiais em Desenvolvimento Regional",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Temas avançados em dinâmica de aglomerações regionais de empreendimentos, inovação, design social, participativo e centrado no ser humano, design de moda."
+    },
+    {
+      "code": "DDI15596",
+      "name": "Tópicos Especiais em Design de Interação",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Novos paradigmas de projeto em meios digitais. Implicações do projeto em design de interação com a sociedade. Reflexões sobre metodologias em Design de Interação."
+    },
+    {
+      "code": "DDI15597",
+      "name": "Tópicos Especiais em Design de Produto",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Temas avançados em desenvolvimento e prototipação de produtos, funções dos produtos industriais, seleção de materiais, design centrado no ser humano, avaliações ergonômicas."
+    },
+    {
+      "code": "DDI15598",
+      "name": "Tópicos Especiais em Materiais",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Temas avançados no estudo dos materiais aplicados aos projetos de design de produto: características, tipologias, processos de fabricação, sustentabilidade, aplicações."
+    },
+    {
+      "code": "DDI15584",
+      "name": "Desenho de Som",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": 6,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "O Desenho de Som como projeto, gestão, discussão teórica e produção. Definição do campo e a relação com o Design. Estado da arte do som, Estéticas, Políticas e Práticas. A gestão de Projeto de Som voltado para a dramaturgia sonora e imersão. Estudo da música e do som como elementos de linguagem do discurso narrativo. Conceito e funcionamento do processo de digitalização"
+    },
+    {
+      "code": "FTA15190",
+      "name": "Ciclo de Vida dos Produtos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 0,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Conceituação. As diferenças entre produto e serviço. Marketing. Sustentabilidade. Ecologia Industrial. Ciclo de Vida de produtos. Análise e avaliação do ciclo de vida sob as perspectivas ambientais e mercadológicas. Estudos de caso."
+    },
+    {
+      "code": "FTA15192",
+      "name": "Design de Coleção de Moda",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15185"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "moda",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Introdução ao design de coleção de peças do vestuário. Apresentação da história e teoria da moda. Introdução ao conhecimento sobre silhueta, principais formas, cores, tecidos, aviamentos, beneficiamentos, estampas e padronagens. Desenvolvimento de competências práticas para o processo criativo de coleção para empresas de moda: pesquisa, conceituação, criação e preparação para a produção."
+    },
+    {
+      "code": "FTA15191",
+      "name": "Experimentação com Materiais",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Desenvolvimento do pensamento crítico analítico por meio da análise de projetos de produtos. Desenvolvimento de exercícios práticos, com ênfase no exercício da metodologia de projeto, nos aspectos conceituais do produto e na experimentação com materiais, abordando temáticas que envolvam produtos de baixa complexidade funcional e estrutural, expressas de forma gráfica e testadas sob a forma de modelos. Ênfase no desenvolvimento de trabalhos individuais e em equipe e reflexões teórico-críticas das soluções propostas."
+    },
+    {
+      "code": "FTA15193",
+      "name": "Design de Serviços",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15185"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Introdução ao design de serviços e suas ferramentas. Estabelecimento das relações entre o design de serviços e outras formas de design. Investigação sobre modelos de negócio inovadores. Desenvolvimento de competências práticas de pesquisa utilizando o design participativo. Pesquisa e práticas para a intensificação do Design Centrado nos Usuários. Experimentação de métodos e ferramentas em projetos de design com perspectiva sistêmica."
+    },
+    {
+      "code": "CAD15195",
+      "name": "Produção Gráfica",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Processos de impressão: tipos, características, tecnologia, insumos, relação custo-benefício, especificações, implantação, situações de uso. Análise de exemplares concretos."
+    },
+    {
+      "code": "DDI15196",
+      "name": "Projeto em Imagem",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15179"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Elaboração de projetos com fotografia, vídeo e outras formas de imagens técnicas, com detalhamento de propostas estéticas e de recursos materiais e humanos para a sua execução."
+    },
+    {
+      "code": "DDI15215",
+      "name": "Semiótica das Mediações 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15184"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Apresentação do conceito de Tradução Intersemiótica. Aplicação da semiótica peirceana na análise de sistemas intersemióticos. Projeto e desenvolvimento de produções intersemióticas."
+    },
+    {
+      "code": "DDI15200",
+      "name": "Design de Tipos Básico",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15178"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Introdução ao desenho de letras e à tipografia enquanto sistema formal. Diferentes elementos na concepção de um estilo tipográfico. Letreiramento como expressão visual/verbal. Tipografia como sistema. Tipografia como linguagem."
+    },
+    {
+      "code": "DDI15205",
+      "name": "Design Editorial 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15178"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Estrutura e anatomia do livro. Tipos elementares de livro. Agentes essenciais na produção de um livro e suas funções (autor, designer, editor, produtor gráfico). Metodologia do projeto de design editorial. Produção editorial e produção gráfica."
+    },
+    {
+      "code": "DDI15208",
+      "name": "Embalagem",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "CIV03944",
+        "DDI15180"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Tipos de embalagem. Funções estruturais e comunicacionais da embalagem. Metodologia do projeto de design embalagem: pesquisa, desenvolvimento/criação, especificações, produção."
+    },
+    {
+      "code": "FTA15210",
+      "name": "Psicologia e Design",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "A construção sócio-histórica dos papéis do designer e do usuário. Contribuições da Psicologia Social, Cognitiva e do Desenvolvimento para a pesquisa com usuário e projeto de produtos, serviços e processos."
+    },
+    {
+      "code": "FTA15211",
+      "name": "Memória Gráfica Capixaba",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "História da imprensa e o ensino do design no Espírito Santo. Aspectos históricos, culturais, econômicos, políticos e tecnológicos acerca da produção gráfica capixaba. Produção e circulação de revistas, jornais e outros efêmeros. Metodologia de coleta de fonte primária e análise gráfica."
+    },
+    {
+      "code": "FTA15212",
+      "name": "História do Design no Brasil",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Estudos sobre a História e a trajetória do Design no Brasil. A cultura e o design brasileiros. O ensino do Design no Brasil."
+    },
+    {
+      "code": "FTA15214",
+      "name": "Design Centrado no Ser Humano",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Design Social. Design Centrado no Ser Humano. Cenários de uso. As fases de inspiração, ideação e implementação. Estudos de caso."
+    },
+    {
+      "code": "DDI15219",
+      "name": "Design e Cinema",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Relação entre Design e Cinema do ponto de vista do desenvolvimento dos efeitos especiais. Relação entre o Primeiro Cinema e o Cinema Comercial Americano Contemporâneo."
+    },
+    {
+      "code": "FTA15221",
+      "name": "Atelier de Fotografia e Design",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15179"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Aspectos históricos, estéticos, contextuais e conceituais de imagem e de fotografia (analógica e digital). Características da imagem fotográfica digital e sua adaptação aos métodos de produção gráfica. Questões técnicas, éticas e legais de produção e tratamento de imagem para produção gráfica. Banco de Imagens. Digitalização. Fotomontagem. Projetos gráficos orientados ao uso de imagem fotográfica e fotomontagem.",
+      "auditNotes": [
+        {
+          "type": "duplicate_offering",
+          "message": "Há dois códigos ativos para Atelier de Fotografia e Design na matriz de mar/2026: FTA15221 (exige DDI15179 e 900h) e o código legado AID10522.",
+          "relatedCodes": [
+            "AID10522"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "FTA15225",
+      "name": "Acessibilidade Digital",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15186"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Introdução à Acessibilidade: contextualização, conceitos e categorias. Categorias de deficiência e sua relação com a interação com sistemas digitais. Avaliação de Acessibilidade: ferramentas, técnicas, WCAG 2.0. Tecnologias Assistivas (TA): categorias, inovação em TA."
+    },
+    {
+      "code": "DDI15226",
+      "name": "Design de Interação",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15186"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Paradigmas de projeto em meios digitais. Experiência do Usuário. Design de Interação: metodologia. Prototipagem e testes."
+    },
+    {
+      "code": "FTA15227",
+      "name": "Design Generativo",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15176"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Design paramétrico e design generativo; computação como ferramenta de expressão e de projeto; entradas e saídas, sensores e atuadores. Interface entre design e arte. Transdução de mídias."
+    },
+    {
+      "code": "FTA15230",
+      "name": "Design Instrucional",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "educacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Fundamentos cognitivos do ensino, aprendizagem e instrução. Abordagens do design instrucional. Tecnologias, meios e plataformas de instrução."
+    },
+    {
+      "code": "DDI15231",
+      "name": "Design e Espaço Construído 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15185"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Design ambiental, sinalização e ambientação. Comunicação para orientação e compreensão do espaço. O espaço como superposição de imagens: imagem arquitetônica, imagem simbólica, imagem da memória, imagem da ação do homem. Implicações ambientais das escolhas projetuais."
+    },
+    {
+      "code": "FTA15234",
+      "name": "Visualização de Dados",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15182"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Visualização de dados através de computação gráfica. Tipologias de gráficos. Mineração de dados. Integração com bases de dados. Programação orientada a objeto, classes e vetores."
+    },
+    {
+      "code": "DDI15235",
+      "name": "Design em APL I",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15185"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Definição e características de aglomerações regionais de empreendimentos. Abordagens do design participativo e inovação social."
+    },
+    {
+      "code": "FTA15237",
+      "name": "Design e Inovação",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15185"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Conceitos de Inovação. Tipos de Inovação. Modelos de articulação entre Governo, Academia e Iniciativa Privada para fomento à Inovação intensiva em Design. Estudos de caso de Inovação em Design no Brasil."
+    },
+    {
+      "code": "FTA15201",
+      "name": "Design de Tipos Intermediário",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15200"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Design de tipos e produção de fonte digital. Aspectos morfológicos, tecnológicos e pragmáticos no design de tipos. Tipografia como insumo para projetos de design. Tipografia como sistema. Tipografia como software."
+    },
+    {
+      "code": "DDI15206",
+      "name": "Design Editorial 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15205"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Estrutura e anatomia de publicações periódicas. Estudo de diferentes exemplos de publicações periódicas. Agentes essenciais na produção de publicações periódicas. Metodologia do projeto de publicações periódicas. Produção editorial e produção gráfica das publicações periódicas."
+    },
+    {
+      "code": "FTA15229",
+      "name": "Design de Jogos 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15228"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "interacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Design de Jogos. Técnicas e aplicações que propiciem o desenvolvimento de um projeto de jogo. Concepção e desenvolvimento de jogos.",
+      "auditNotes": [
+        {
+          "type": "orphan_prerequisite",
+          "message": "No PDF oficial de mar/2026, esta disciplina exige DDI15228 (Design de Jogos 1), código ausente da matriz ativa atual. Consulte a Coordenação antes da matrícula.",
+          "relatedCodes": [
+            "DDI15228"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "FTA15232",
+      "name": "Design e Espaço Construído 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15231"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Sistematização e documentação de projetos de sinalização; especificações técnicas e documentação para produção; métodos e técnicas de prototipação rápida"
+    },
+    {
+      "code": "FTA15236",
+      "name": "Design em APL II",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15235"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Aplicação prática de métodos e técnicas de design participativo em arranjos produtivos locais."
+    },
+    {
+      "code": "FTA15202",
+      "name": "Design de Tipos Avançado",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "FTA15201"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Laboratório de design de tipos e produção de fontes digitais. Famílias e sistemas tipográficos complexos. Tipografia como software. Tipografia e programação."
+    },
+    {
+      "code": "FTA15233",
+      "name": "Design e Espaço Construído 3",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "FTA15232"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Design de exposições; projetos narrativos em espaços de circulação; interseções entre design gráfico e cenografia; recursos interativos; técnicas e materiais"
+    },
+    {
+      "code": "FTA15207",
+      "name": "Experimentação Gráfica",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 60,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Elaboração de trabalhos experimentais no âmbito do design gráfico, com foco em impressos. Exercícios de linguagem gráfica; exploração de técnicas de manipulação de imagem no ambiente digital; experimentação plástica com materiais variados em trabalhos manuais; investigação de processos de impressão alternativos."
+    },
+    {
+      "code": "DDI15216",
+      "name": "Semiótica das Mediações 3",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15184"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Aplicação dos conceitos da Semiótica Peirceana na produção gráfica. Análise e redesign de cartaz de cinema."
+    },
+    {
+      "code": "DDI15217",
+      "name": "Semiótica das Mediações 4",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15184"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Aplicação da semiótica peirceana nos processos de leitura e decodificação de imagens advindas das linguagens do entretenimento: vinhetas, séries televisivas, animações, games etc"
+    },
+    {
+      "code": "DDI17008",
+      "name": "Design e Espaço Construído 4",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 1,
+      "hours": 60,
+      "distribution": {
+        "teorica": 20,
+        "exercicios": 20,
+        "laboratorio": 20,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "CIV03944",
+        "DDI15186"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Concepção, desenvolvimento, representação visual e especificação de projetos de ambientes e interiores de baixa complexidade."
+    },
+    {
+      "code": "DDI17009",
+      "name": "Ética e Prática Profissional",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1200,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Ética e prática profissional no campo do design."
+    },
+    {
+      "code": "DDI17010",
+      "name": "Teoria do Design 2 – Gestão, Pensamento e Metodologia de Projetos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1200,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Desenvolvimento de propostas de projeto. Fundamentação. Escopo. Estado da arte. Cronograma e orçamento. Recursos humanos. Estratégias retóricas de pensamento e argumentação projetual."
+    },
+    {
+      "code": "DDI17012",
+      "name": "Design e Museologia 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15181"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "História panorâmica dos museus; a concepção de museu; fundamentos da museologia; interfaces entre a museologia e o design; práticas de projeto de design nas instituições museais."
+    },
+    {
+      "code": "DDI17013",
+      "name": "Design Computacional 4 – Sistemas Administrativos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15306"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "interacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Desenvolvimento da parte secundária (back-end) de sistemas interativos. Linguagens de programação do tipo script para a parte secundária. Geração dinâmica de documentos hipertexto. Modelagem de bancos de dados. Projeto de interfaces de programação de aplicações simples (APIs) e de sistemas administrativos."
+    },
+    {
+      "code": "DDI17014",
+      "name": "Design Computacional 2 – Sistemas Interativos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15176"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Desenvolvimento da parte frontal (front-end) de sistemas interativos. Linguagens de programação do tipo script. Geração e manipulação dinâmica de documentos hipertexto.",
+      "auditNotes": [
+        {
+          "type": "duplicate_offering",
+          "message": "Há dois códigos ativos com o mesmo título na matriz de mar/2026: DDI17014 (exige DDI15176) e DDI15306 (referenciado por DDI17013).",
+          "relatedCodes": [
+            "DDI15306"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DDI17015",
+      "name": "Design de Mobiliário",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15180",
+        "CIV03944"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Princípios básicos do design de móveis. Pensamento projetual e metodologias para o desenvolvimento de mobiliário. Ergonomia aplicada, antropometria e acessibilidade. Representação gráfica e modelagem tridimensional. Seleção de materiais e processos produtivos. Prototipagem manual/digital e desenvolvimento de projeto de baixa complexidade"
+    },
+    {
+      "code": "DDI17016",
+      "name": "Design e Propriedade Intelectual",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Introdução à propriedade intelectual: direito de autor e propriedade industrial. Propriedade industrial: marcas, patentes e registros de desenho industrial. Direito de autor e design. Interseções da propriedade intelectual no design. Creative commons, design open source, inteligência artificial, novos modelos de geração do conhecimento e sua interseção com a propriedade intelectual."
+    },
+    {
+      "code": "DDI17011",
+      "name": "OPInE I – Oficina de Projeto em Inovação e Empreendedorismo I",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "gestao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Oficina de projetos em Inovação e Empreendedorismo pautados em desafios abertos e reais. Desenvolvimento de soluções com viabilidade técnica e mercadológica. Metodologias Ativas de Aprendizagem para dinâmicas individuais e em grupos. Temáticas e ferramentas abordadas: criatividade, inovação, empreendedorismo, proposta de valor, persona, mapa de empatia, instrumentos de coleta de dados, pesquisa de mercado, apresentações de alto impacto (pitch), canvas de modelo de negócios, produto mínimo viável (MVP)."
+    },
+    {
+      "code": "DDI17558",
+      "name": "Fibras e Fios: Técnicas e Práticas de Manualidades",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 30,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "moda",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "As fibras e fios: História e características de fabricação. Manualidades com fibras e fios através de exercícios práticos dirigidos. Exploração de técnicas manuais e artesanais com materiais fibrosos primários (fios, fibras, tramas, tecidos, tecidos não tecidos). O uso criativo das fibras e fios no Design. Projetos e documentação imagética e digital para replicação da técnica e/ou produto e/ou disseminação do conhecimento (manual técnico colaborativo e repositório digital de processos)."
+    },
+    {
+      "code": "DDI17559",
+      "name": "Massas e (SEMI)RÍGIDOS: Técnicas e Práticas de Manualidades",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 30,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Manualidades escultóricas e construtivas através de exercícios práticos dirigidos. Exploração de técnicas manuais de modelagem (subtrativa e aditiva) com massas primárias (de baixo custo, papel machê, etc.) e construção de formas com materiais diversos primários de baixo custo e reuso. O uso criativo de massas e materiais rígidos-semi rígidos-maleáveis no Design. Projetos e documentação imagética e digital para replicação da técnica e/ou produto e/ou disseminação do conhecimento (manual técnico colaborativo e repositório digital de processos)."
+    },
+    {
+      "code": "DDI17560",
+      "name": "Papel: Técnicas e Práticas de Manualidades",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 30,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "O papel, história e características de fabricação. Manualidades com papel através de exercícios práticos dirigidos. Exploração de técnicas manuais e artesanais com papel como material primário (papel artesanal, papel colé, machê, papietagem, encadernações, origamis, livros pop up, entre outros). O uso criativo do papel no Design. Projetos e documentação imagética e digital para replicação da técnica e/ou produto e/ou disseminação do conhecimento (manual técnico colaborativo e repositório digital de processos)."
+    },
+    {
+      "code": "DDI17561",
+      "name": "Design e Ilustração",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15177"
+      ],
+      "prerequisiteHours": 1000,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Estudo da ilustração como parte de um projeto de design. Conceituação e tipos de ilustração. O designer como ilustrador. O design como processo de concepção, desenvolvimento e produção de ilustrações."
+    },
+    {
+      "code": "DDI17562",
+      "name": "Projeto Expográfico 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Aspectos históricos e tipológicos da função comunicativa dos museus. Curadoria e expografia. Tipos, duração e temáticas gerais de exposições. Estratégias expográficas. Exposições virtuais e itinerantes. Acervos, reserva técnica, laudos e documentos. Serviço educativo e monitoria. Acessibilidade e inclusão em exposições. Aspectos administrativos e legais. Propostas para financiamento de exposições. Teoria e prática do projeto expográfico. Tipos de avaliação de exposições. Estudos de visitantes. Exposições e popularização da ciência. Realização de exercícios de baixa complexidade."
+    },
+    {
+      "code": "DDI17563",
+      "name": "Projeto Expográfico 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Aspectos históricos e tipológicos da função comunicativa dos museus. Curadoria e expografia. Tipos, duração e temáticas gerais de exposições. Estratégias expográficas. Exposições virtuais e itinerantes. Acervos, reserva técnica, laudos e documentos. Serviço educativo e monitoria. Acessibilidade e inclusão em exposições. Aspectos administrativos e legais. Propostas para financiamento de exposições. Teoria e prática do projeto expográfico. Tipos de avaliação de exposições. Estudos de visitantes. Exposições e popularização da ciência. Realização de exercícios e projetos de média complexidade."
+    },
+    {
+      "code": "DDI17564",
+      "name": "Projeto Expográfico 3",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "informacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Aspectos históricos e tipológicos da função comunicativa dos museus. Curadoria e expografia. Tipos, duração e temáticas gerais de exposições. Estratégias expográficas. Exposições virtuais e itinerantes. Acervos, reserva técnica, laudos e documentos. Serviço educativo e monitoria. Acessibilidade e inclusão em exposições. Aspectos administrativos e legais. Propostas para financiamento de exposições. Teoria e prática do projeto expográfico. Tipos de avaliação de exposições. Estudos de visitantes. Exposições e popularização da ciência. Realização de exercícios e projetos de alta complexidade."
+    },
+    {
+      "code": "DDI17599",
+      "name": "Sistemas de Identidade Visual 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI15184"
+      ],
+      "prerequisiteHours": 900,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Identidade visual: definição e componentes básicos. Constituição histórica e exemplos emblemáticos. Dimensões do fenômeno institucional com vistas à identidade visual. Metodologia de projeto. Análise diagnóstica de Sistemas de identidade visual existentes. Proposta e planejamento de intervenção marcária. Sistemas de identidade visual e sua implantação. Manual de Identidade Visual: elaboração, redação, construção e limitações. Branding. Realização de projeto de baixa complexidade."
+    },
+    {
+      "code": "DDI17600",
+      "name": "Sistemas de Identidade Visual 2",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI17599"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Identidade visual: definição e componentes básicos. Constituição histórica e exemplos emblemáticos. Dimensões do fenômeno institucional com vistas à identidade visual. Metodologia de projeto. Análise diagnóstica de Sistemas de identidade visual existentes. Proposta e planejamento de intervenção marcária. Sistemas de identidade visual e sua implantação. Manual de Identidade Visual: elaboração, redação, construção e limitações. Branding. Realização de projeto de média complexidade."
+    },
+    {
+      "code": "DDI17601",
+      "name": "Sistemas de Identidade Visual 3",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DDI17600"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Identidade visual: definição e componentes básicos. Constituição histórica e exemplos emblemáticos. Dimensões do fenômeno institucional com vistas à identidade visual. Metodologia de projeto. Análise diagnóstica de Sistemas de identidade visual existentes. Proposta e planejamento de intervenção marcária. Sistemas de identidade visual e sua implantação. Manual de Identidade Visual: elaboração, redação, construção e limitações. Branding. Realização de projeto de alta complexidade."
+    },
+    {
+      "code": "DDI17603",
+      "name": "Design Educacional: Fundamentos e Metodologias",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 0,
+        "laboratorio": 15,
+        "extensao": 15
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "educacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Organização da educação no Brasil: modalidades, níveis, tipologias e órgãos reguladores. Fundamentos das teorias de ensino e de aprendizagem. Design Educacional: relações interdisciplinares entre Design, Educação, Comunicação e Tecnologias. Planejamento e concepção de projetos educacionais, incluindo aspectos da didática, design instrucional e seus modelos. Desenvolvimento de atividades de extensão que articulam os conhecimentos teóricos e práticos de planejamento de ensino com as necessidades da comunidade"
+    },
+    {
+      "code": "DDI17605",
+      "name": "Técnicas e Processos Integrados: Manualidades e Design",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 30,
+        "extensao": 15
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 900,
+      "axisId": "produtos",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Técnicas manuais e artesanais para o desenvolvimento de soluções em design. Exploração de materiais diversos, com ênfase em recursos naturais e de baixo custo. Pesquisas estéticas e técnicas que favoreçam experimentações e prototipagem criativa a partir do uso, da redução, da reutilização e da reciclagem de recursos. Projetos e documentação imagética e digital para replicação da técnica e/ou produto e/ou disseminação do conhecimento (manual técnico colaborativo e repositório digital de processos). A disciplina prevê o desenvolvimento de atividades de extensão que articulam os conhecimentos teóricos e práticos adquiridos no componente curricular com as necessidades da comunidade."
+    },
+    {
+      "code": "DDI17604",
+      "name": "Design Educacional: Ações Educativas",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 30,
+        "extensao": 15
+      },
+      "prerequisiteCodes": [
+        "DDI17603",
+        "FTA15209",
+        "FTA15224"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "educacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Conhecimentos e competências para quem ensina: oralidade, narrativas, planejamento e fundamentação. Didática e Interdisciplinaridade. Materiais didáticos e objetos de aprendizagem para criação de experiências de aprendizagem e mediação do conhecimento. Produção, execução e avaliação de estudantes e de impacto em ações educativas. Desenvolvimento de atividades de extensão que articulam os conhecimentos teóricos e práticos de ensino com as necessidades da comunidade.",
+      "auditNotes": [
+        {
+          "type": "orphan_prerequisite",
+          "message": "No PDF oficial de mar/2026, esta disciplina exige FTA15209 e FTA15224 além de DDI17603; esses dois códigos antigos de Design Educacional não constam mais na tabela ativa.",
+          "relatedCodes": [
+            "FTA15209",
+            "FTA15224"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DDI17602",
+      "name": "Design Educacional: Mídias Educativas",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 30,
+        "extensao": 15
+      },
+      "prerequisiteCodes": [
+        "DDI17603",
+        "FTA15209",
+        "FTA15224"
+      ],
+      "prerequisiteHours": null,
+      "axisId": "educacao",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Conceitos e tipologias de mídias e artefatos para a aprendizagem: material didático, recursos educacionais abertos e objetos de aprendizagem. Etapas de design e desenvolvimento de soluções educacionais inovadoras, abrangendo técnicas digitais e manuais. Prototipagem, avaliação e validação de mídias educativas. Desenvolvimento de atividades de extensão que articulam os conhecimentos teóricos e práticos da produção de mídias educativas com as necessidades da comunidade.",
+      "auditNotes": [
+        {
+          "type": "orphan_prerequisite",
+          "message": "No PDF oficial de mar/2026, esta disciplina exige FTA15209 e FTA15224 além de DDI17603; esses dois códigos antigos de Design Educacional não constam mais na tabela ativa.",
+          "relatedCodes": [
+            "FTA15209",
+            "FTA15224"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DDI11253",
+      "name": "Estudos Comparados em Teoria do Design",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 30,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "teoria",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Leitura comparada e discussão de autores diversos da Teoria do Design, com enfoque nas suas diferentes abordagens e enfoques."
+    },
+    {
+      "code": "DDI11444",
+      "name": "Estudo e Produção de Animação",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Estudo da história da animação. Conhecimento dos princípios da animação clássica, aplicações e técnicas que propiciem o desenvolvimento de um projeto de animação."
+    },
+    {
+      "code": "DDI15306",
+      "name": "Design Computacional 2 – Sistemas Interativos",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Desenvolvimento das partes frontal (front-end) e secundária (back-end) de sistemas interativos. Linguagens de programação do tipo script. Geração dinâmica de documentos hipertexto. Modelagem de bancos de dados. Projeto de interfaces de programação de aplicações simples (APIs).",
+      "auditNotes": [
+        {
+          "type": "duplicate_offering",
+          "message": "Há dois códigos ativos com o mesmo título na matriz de mar/2026: DDI15306 (sem pré-requisito listado, usado por DDI17013) e DDI17014 (exige DDI15176).",
+          "relatedCodes": [
+            "DDI17014"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AID03963",
+      "name": "Tópicos Especiais em Design III",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Conceituação, técnica de impressão e desenvolvimento de um projeto individual."
+    },
+    {
+      "code": "DDI16410",
+      "name": "Fabricação Digital 1",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "produtos",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Prototipação rápida e fabricação digital. Tecnologia utilizadas e aplicações em diferentes escalas de produção. Materialização digital: sistemas aditivos, subtrativos e formativos. Manufatura aditiva. Impressão 3D e suas tipologias. Modelagem tridimensional. Ferramentas e acabamento para objetos impressos. Desenvolvimento de projeto final da disciplina."
+    },
+    {
+      "code": "AID03961",
+      "name": "Tópicos Especiais em Design I",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A disciplina de Tópicos em Design 1 é idêntica às seguintes disciplinas: Tópicos em Design 2 (AID03962); Tópicos em Design 3 (AID03963); Tópicos em Design 4 (AID03964); Tópicos em Design 5 (AID03965); Tópicos em Design 6 (AID03966). A diferença entre os programas está ligada aos professores proponentes das disciplinas, conforme detalhamento."
+    },
+    {
+      "code": "AID03966",
+      "name": "Tópicos Especiais em Design VI",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Tópicos especiais em design."
+    },
+    {
+      "code": "AID10522",
+      "name": "Atelier de Fotografia e Design",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Aspectos históricos, estéticos, contextuais e conceituais de imagem e de fotografia (analógica e digital). Características da imagem fotográfica digital e sua adaptação aos métodos de produção gráfica. Questões técnicas, éticas e legais de produção e tratamento de imagem para produção gráfica. Banco de Imagens. Digitalização. Fotomontagem. Projetos gráficos orientados ao uso de imagem fotográfica e fotomontagem.",
+      "auditNotes": [
+        {
+          "type": "duplicate_offering",
+          "message": "Código legado de Atelier de Fotografia e Design que coexiste com FTA15221 na tabela oficial de mar/2026.",
+          "relatedCodes": [
+            "FTA15221"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AID03965",
+      "name": "Tópicos Especiais em Design V",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Introdução à História do cinema."
+    },
+    {
+      "code": "AID03962",
+      "name": "Tópicos Especiais em Design II",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "grafico",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Técnicas de serigrafia e impressão."
+    },
+    {
+      "code": "DDI15307",
+      "name": "Design Computacional 3 – Ciência de Dados",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "informacao",
+      "axisOrigin": "ppc_oficial",
+      "ementa": "Ciência de dados. Estatística frequentista. Medidas fundamentais e derivadas. Distribuições de frequências. Medidas de tendência central e variabilidade. Amostras e populações. Testes de hipóteses e tomada de decisão. Visualização de dados com linguagens de programação e pacotes estatísticos."
+    },
+    {
+      "code": "AID10523",
+      "name": "Teoria e Crítica em Fotografia",
+      "block": "profissionalizante",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": "imagem",
+      "axisOrigin": "inferido_ementa",
+      "ementa": "Bibliografia Básica"
+    },
+    {
+      "code": "DAV13895",
+      "name": "Xilogravura",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13874"
+      ],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aprofundamento dos aspectos conceituais, históricos e poéticos da gravura. Possibilidades de investigação artística e proposições de projeto individual. Ênfase no desenvolvimento de trabalhos em xilogravura."
+    },
+    {
+      "code": "DAV13898",
+      "name": "Serigrafia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aprofundamento dos aspectos conceituais, históricos e poéticos da gravura. Possibilidades de investigação artística e proposições de projeto individual. Enfase no desenvolvimento de trabalhos em serigrafia."
+    },
+    {
+      "code": "DAV13896",
+      "name": "Litografia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13874"
+      ],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aprofundamento dos aspectos conceituais, históricos e poéticos da gravura. Possibilidades de investigação artística e proposições de projeto individual. Enfase no desenvolvimento de trabalhos em litografia."
+    },
+    {
+      "code": "DAV13897",
+      "name": "Gravura em Metal",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13897"
+      ],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aprofundamento dos aspectos conceituais, históricos e poéticos da gravura. Possibilidades de investigação artística e proposições de projeto individual. Ênfase no desenvolvimento de trabalhos em gravura em metal."
+    },
+    {
+      "code": "DAV13889",
+      "name": "Desenho Contemporâneo",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13885"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Reflexões em desenho, enfocando as relações entre autonomia e limites disciplinares. A inserção do desenho no sistema da arte e nas discussões sobre a contemporaneidade. Noções acerca de espacialidade, temporalidade, gestualidade, indicialidade, registro e autorreferência. Concepção de poéticas individuais."
+    },
+    {
+      "code": "DAV13904",
+      "name": "Cerâmica I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudos das propriedades físico-químicas das argilas. O conceito de Cerâmica e sua evolução. Conhecimento do instrumental e equipamentos. Desenvolvimento de projetos planares e tridimensionais no suporte cerâmico."
+    },
+    {
+      "code": "DAV13905",
+      "name": "Cerâmica II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13904"
+      ],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Preparação de pastas cerâmicas. Engobe e esmalte - teoria e prática. Estudos sobre os tipos de fornos e queimas. Planejamento e execução de projetos planares e tridimensionais com Cerâmica esmaltada."
+    },
+    {
+      "code": "DAV13873",
+      "name": "Multimeios",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Reflexão teórica e atividades práticas relativas a uma poética multidisciplinar, tendo em vista a permeabilidade entre os meios e a crescente presença de investigações transversais. Experimentação com elementos textuais e audiovisuais, explorando o terreno crítico da relação da arte com os meios de reprodutibilidade técnica."
+    },
+    {
+      "code": "DAV13874",
+      "name": "Gravura",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução ao estudo da gravura como expressão artística. Experimentação e análise das características constitutivos da obra gráfica e desenvolvimento de pesquisas utilizando diferentes suportes e procedimentos."
+    },
+    {
+      "code": "DAV13867",
+      "name": "Espacialidades",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13862"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Aprofundamento e adequação de projetos tridimensionais, objetivando a expansão experimental e poética na direção das linguagens espaciais incluindo esculturas, instalações, ambientes, ativação do espectador, interfaces arquitetônicas, e modos de exibição dos projetos."
+    },
+    {
+      "code": "DAV13894",
+      "name": "Conservação de Obras de Arte",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [
+        "DAV13869"
+      ],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Desenvolvimento histórico e conceitual da conservação-restauração de bens culturais; composição material da obra de arte e vulnerabilidade de materiais às degradações; condições ambientais e agentes de degradação de obras de arte; conservação preventiva de acervos (acondicionamento, manuseio, embalagem, transporte, monitoramento e controle dos fatores ambientais); Reflexões sobre os processos de produção, exposição e musealização da arte contemporânea. Desenvolvimento de exercícios práticos de conservação preventiva.",
+      "auditNotes": [
+        {
+          "type": "orphan_prerequisite",
+          "message": "No PDF oficial de mar/2026, esta optativa transversal exige DAV13869, disciplina do Departamento de Artes Visuais fora do rol do PPC Design.",
+          "relatedCodes": [
+            "DAV13869"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ECO04691",
+      "name": "Introdução à Economia Política",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Economia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Noções introdutórias: sistema econômico; contas nacionais; orçamento e dívida pública; moeda e sistema financeiro; balanço de pagamentos e dívida externa, emprego, salários e distribuição de renda. Riqueza, valor e distribuição. Clássicos, Neoclássicos e Marx."
+    },
+    {
+      "code": "CAR15297",
+      "name": "Pós-modernismo: Do Termo ao Conceito",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Centro de Artes",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Origens da noção de pós-moderno. Transformações e ajustes desta noção. O argumento do ecletismo contra o purismo. A desideologização da produção artística. A revalorização do prazer estético. A ideia das metanarrativas. Jürgen Habermas versus Jean-François Lyotard. Jean-François Lyotard versus Fredric Jameson."
+    },
+    {
+      "code": "ECO07705",
+      "name": "Introdução à Economia Política",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Economia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Noções introdutórias: sistema econômico; contas nacionais; orçamento e dívida pública; moeda e sistema financeiro; balanço de pagamentos e dívida externa, emprego, salários e distribuição de renda. Riqueza, valor e distribuição. Clássicos, Neoclássicos e Marx."
+    },
+    {
+      "code": "ART02272",
+      "name": "Fundamentos da Música I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceitos fundamentais do ritmo musical. Notações de ritmo: posição X duração. Frase rítmica. Leitura rítmica. Notação das alturas dos sons musicais. Frase melódica. Prática de criação musical."
+    },
+    {
+      "code": "ARQ01247",
+      "name": "Paisagismo I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquitetura e Urbanismo",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 60,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Elementos conceituais, metodológicos e instrumentos básicos para análise de problemas paisagísticos. Análise do escopo do planejamento paisagístico. As diferentes abordagens integradas da organização espacial e paisagística, elementos naturais e vegetação, elementos construídos - os elementos do projeto. Conhecimentos, concepções e desenhos de elementos construtivos e acessórios. Investigação do uso de espécies vegetais locais."
+    },
+    {
+      "code": "FTA03592",
+      "name": "Geometria Gráfica II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquitetura e Urbanismo",
+      "credits": 4,
+      "hours": 90,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 60,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo da perspectiva Linear Cônica: elementos fundamentais; formas planas; formas tridimensionais. Métodos de construção da Perspectiva Linear Cônica: Método das visuais e Dominantes; Método dos pontos Medidores - um, dois e três pontos de fuga. Estudo geométrico das sombras. Estudo Geométrico dos reflexos perspectiva de edificações. Arte final."
+    },
+    {
+      "code": "FTA03930",
+      "name": "Estética e História da Arte I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Principais manifestações artísticas no Ocidente, da pré-história ao século XVI, e no Oriente e América Pré-Colombiana. Antecedentes primitivos e remotos, antigas civilizações, classicismo greco-romano, a Idade Média. O nascimento da Idade Moderna: Mudanças sociais, políticas, econômicas, culturais e religiosas no Renascimento. Início das vertentes pós-clássicas, Maneirismo."
+    },
+    {
+      "code": "FTA03585",
+      "name": "Geometria Gráfica I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquitetura e Urbanismo",
+      "credits": 4,
+      "hours": 90,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 60,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Projeção. Sistema de Proeção. Homologia. Noções de axonometria. Sistema Diédrico de Monge: elementos fundamentais. Operações (métodos) auxiliares. Poliedros. Superfícies de revolução: cone, cilindro, esfera (o desenvolvimento dos conteúdos será acompanhado de aplicações práticas em desenho de arquitetura, como: telhados, escadas helicoidais, volumes arquitetônicos, plantas, cortes e vistas)."
+    },
+    {
+      "code": "ART03959",
+      "name": "Tecnologia Musical I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Bibliografia Básica"
+    },
+    {
+      "code": "DLV03252",
+      "name": "Língua Port Produção de Texto",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Línguas Vernáculas",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Leitura comentada de textos. Produção de texto oral e escrito. Análise discursiva do texto do aluno."
+    },
+    {
+      "code": "ARQ01549",
+      "name": "Paisagismo II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquitetura e Urbanismo",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 60,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Análise das relações entre massas edificadas e a paisagem. A paisagem e o desenho urbano imagem da cidade. Projetos paisagísticos à escala do ambiente urbano, pesquisa sobre as conformações ambientais do espaço urbano e a valorização da paisagem."
+    },
+    {
+      "code": "STA00001",
+      "name": "Estatística Social",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Estatística",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Princípios básicos do planejamento de uma pesquisa, noções de amostragem, descrição e exploração de dados categorizados, distribuição de dados quantitativos, medidas descritivas, noções de probabilidade, noções de estimação de parâmetros."
+    },
+    {
+      "code": "STA03927",
+      "name": "Estatística Aplicada",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Estatística",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estatística descritiva com utilização de pacotes estatísticos. Noções de probabilidade e curva normal. Conceitos em inferência estatística. Integração dos procedimentos estatísticos à pesquisa científica e ao processo de tomada de decisão."
+    },
+    {
+      "code": "STA04692",
+      "name": "Estatística Aplicada Ás Ciências Sociais I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Estatística",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "O planejamento de uma pesquisa. Noções básicas dos métodos amostrais. Seriação e tabulação. Representação gráfica. Medidas descritivas de posição e dispersão. A curva normal. Análise bidimensional."
+    },
+    {
+      "code": "DTI12799",
+      "name": "Introdução à Engenharia Ambiental",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Tecnologia Industrial",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Fundamentos: a crise ambiental; leis de conservação de massa e de energia; ecossistemas; ciclos biogeoquímicos; a dinâmica das populações; bases do desenvolvimento sustentável. Poluição ambiental: a energia e o meio ambiente; o meio aquático; o meio terrestre; o meio atmosférico. Desenvolvimento sustentável: conceitos básicos; economia e meio ambiente; aspectos legais e institucionais; avaliação de impactos ambientais. Estudo de impacto ambiental (EIA) e o relatório de impacto sobre o meio ambiente (RIMA). Gestão ambiental: normas atuais."
+    },
+    {
+      "code": "DTI12785",
+      "name": "Princípios de Ciências de Materiais",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Tecnologia Industrial",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Propriedades, estrutura e comportamentos de materiais. Ligações químicas. Materiais não metálicos (polímeros, materiais cerâmicos). Materiais metálicos. Princípios de metalurgia. Diagramas de equilíbrio. Deformações elásticas e plásticas, mecanismos de aumento de resistência, ensaios mecânicos (dureza, tração, fadiga, impacto, mecânica da fratura, fluência)."
+    },
+    {
+      "code": "DTI12767",
+      "name": "Processamento de Dados",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Tecnologia Industrial",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 0,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Metodologia de desenvolvimento de algoritmos no contexto da Engenharia. Linguagens de Programação. Desenvolvimento de aplicações."
+    },
+    {
+      "code": "DTI12763",
+      "name": "Introdução à Engenharia de Produção",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Tecnologia Industrial",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Organização do curso e vida acadêmica. História da engenharia. Áreas da engenharia de produção. Papel da engenharia e do engenheiro de produção. Projeto de engenharia. O desenho do projeto. Definição do problema. Funções e requisitos. Geração e avaliação de alternativas. Modelagem, análise e otimização de projetos. Comunicação do resultado do projeto. Liderança e gestão do processo do projeto. Ética no projeto."
+    },
+    {
+      "code": "MUS10564",
+      "name": "Introdução a Trilha Musical",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 2,
+      "hours": 30,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A música como elemento das linguagens audiovisuais. Aspectos histórico e técnico. Prática de criação de trilha musical nas diferentes tipologias. Construção dos gêneros e estilos adequados para as diferentes narrativas fílmicas."
+    },
+    {
+      "code": "MUS10316",
+      "name": "História da Música III",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História da música ocidental na primeira metade do século XX. Prática de ensino de história da música."
+    },
+    {
+      "code": "MUS10310",
+      "name": "História da Música II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História da música ocidental na primeira metade do século XX. Prática de ensino de história da música."
+    },
+    {
+      "code": "MUS10042",
+      "name": "História da Música I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História da música ocidental da Antiguidade Clássica até a primeira metade do século XVIII. Prática de ensino de história da música."
+    },
+    {
+      "code": "MUS10284",
+      "name": "História da Música I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História da música ocidental da Antiguidade Clássica até a primeira metade do século XVIII. Prática de ensino de história da música."
+    },
+    {
+      "code": "CAR15301",
+      "name": "Patrimônio Afro- Brasileiro: Culturas Étnicas Populares",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Centro de Artes",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A disciplina aborda questões das identidades culturais afro-brasileiras e indígenas, nas práticas populares e artísticas na sociedade brasileira, a partir do conceito de memória e patrimônio cultural."
+    },
+    {
+      "code": "CAR15300",
+      "name": "O Corpo na Arte Contemporânea",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Centro de Artes",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo da presença do corpo na arte contemporânea em propostas de body art, happening e performance. Apresentação dos modos literais e meteóricos de figurar o corpo para discutir a presença, o gesto, as referências indiciárias, abrangendo desde a ideia de teatralidade às propostas colaborativas, da ocupação do espaço artístico às intervenções na vulgaridade do mundo, assim como a relação do corpo com as mídias entre imagens, representações, ficções e narrativas, considerando a produção artística da década de 1950 à atualidade."
+    },
+    {
+      "code": "CAR15299",
+      "name": "A Fotografia na Arte Contemporânea",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Centro de Artes",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Reflexões centradas na relação entre fotografia e arte contemporânea na busca de aprofundamento, assim como de revisão e dos desdobramentos das questões suscitadas por propostas artísticas da década de 1950 às primeiras décadas do século XXI, definidas a cada semestre letivo."
+    },
+    {
+      "code": "CAR15298",
+      "name": "Processo de Criação e Arte Contemporânea",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Centro de Artes",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudos sobre a prática artística contemporânea, a partir da relação entre ética e estética, com ênfase na análise de trabalhos em artes visuais relacionados às práticas participativas e as novas mídias, considerando seus processos de ocorrência e desenvolvimento."
+    },
+    {
+      "code": "DTA13865",
+      "name": "Fundamentos e Práticas do Ensino da Arte II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 5,
+      "hours": 105,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "O Ensino da Arte numa perspectiva de inclusão estética e social. Estudo e aplicação de conceitos e da semântica da linguagem visual no ensino da arte. Teorias e metodologias de leitura de imagem na prática de ensino de arte. Desenvolvimento de projetos de acompanhamento e análise do currículo para o ensino da arte na Educação Básica. Desenvolvimento de projetos de atuação junto à comunidade."
+    },
+    {
+      "code": "DTA04979",
+      "name": "Interpretação e Direção",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Princípios básicos da interpretação e direção teatral. Desenvolvimento da imaginação sensibilidade e expressividade do(a) ator/atriz. Exercícios práticos de improvisação e direção."
+    },
+    {
+      "code": "DTA04978",
+      "name": "Artes da Performance",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudos antropológicos e etnocenológicos das artes e das práticas performativas e dos seus processos criativos na criação de instalações e performances tendo como suporte o corpo do Performer e sua relação sinestésica com o espectador."
+    },
+    {
+      "code": "DTA13860",
+      "name": "Arte Contemporânea",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Arte nacional e internacional, dos anos de 1960 até a atualidade."
+    },
+    {
+      "code": "DTA13872",
+      "name": "Arte Moderna",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Arte do Pré Romantismo e Neoclassicismo ao Pós-Impressionismo."
+    },
+    {
+      "code": "DTA13868",
+      "name": "Arte do Renascimento e Barroco",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Arte do Renascimento ao Barroco e Rococó, na Europa, América Espanhola e Brasil."
+    },
+    {
+      "code": "DTA13864",
+      "name": "Arte Antiga e Medieval",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo das manifestações artísticas nos campos da Arquitetura, da Escultura, da Pintura e das Artes menores, aplicadas, do Período Helênico (séc. XI a. C. - 323 a. C.) ao Gótico Internacional (c. 1375-1425)"
+    },
+    {
+      "code": "DTA13875",
+      "name": "Filosofia da Arte",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução a conceitos e problematizações de Filosofia da Arte a partir da interpretação de instâncias estéticas e políticas presentes nas expressões artísticas e culturais contemporâneas, enfatizando aspectos da crítica, da experiência estética e da inter-relação entre linguagens artísticas ."
+    },
+    {
+      "code": "DTA13861",
+      "name": "Fundamentos e Práticas do Ensino da Arte I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 5,
+      "hours": 115,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 55,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo dos conceitos e princípios sócio-filosófico-culturais, psicológicos e estéticos do ensino da arte. A constituição histórica do campo do currículo do ensino da arte na Educação Básica: fundamentos, concepções, perspectivas e implicações. A proposta de ensino da arte para a Educação Básica, conteúdos e objetivos do ensino de arte na Base Nacional Comum Curricular. Desenvolvimento de projetos de atuação junto à comunidade."
+    },
+    {
+      "code": "COS11585",
+      "name": "Direção de Arte em Audiovisual",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Bibliografia Básica"
+    },
+    {
+      "code": "COS11583",
+      "name": "Análise Fílmica",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Bibliografia Básica"
+    },
+    {
+      "code": "COS04838",
+      "name": "Teorias e Práticas de Linguagem Visual/fotojornali Smo",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 30,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Breve histórico da técnica e da fotografia como registro de fatos: estrutura, tipos, características e funcionamento de câmeras fotográficas óticas; produtos e química da fotografia; linguagem e expressão fotográfica no jornalismo e no documentarismo. Acessórios, laboratórios, revelação de filme e do papel fotográfico no jornalismo. Concepção e realização da reportagem fotográfica. Estudo de imagens de nomes fundamentais do fotojornalismo e documentarismo."
+    },
+    {
+      "code": "COS04828",
+      "name": "Teorias da Comunicação – Perspectivas Contemporâneas",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Panorama das diversas correntes teóricas da comunicação contemporâneas. As teorias latinoamericanas. Os principais estudos brasileiros."
+    },
+    {
+      "code": "COS04827",
+      "name": "Teorias da Comunicação – Perspectivas Históricas",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "As diferenças entre a cultura de elite, a comunicação de massa e a autocomunicação de massa. Panorama das diversas correntes teóricas da comunicação de massa. Contribuições interdisciplinares para a constituição de uma teoria da comunicação."
+    },
+    {
+      "code": "COS10071",
+      "name": "Processos Criativos no Audiovisual",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A imagem; os sons. Expressão audiovisual: em fotografia, cinema, vídeo, animação. Introdução à linguagem audiovisual. Descondicionamento do olhar e criatividade. Pensamento audiovisual. Percepção e educação dos sentidos. Audiovisual e experimental, narrativo clássico, ficcional / não-ficcional. Autores, movimentos, escolas."
+    },
+    {
+      "code": "COS10072",
+      "name": "História e Estéticas do Audiovisual I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "História do cinema. Pré-cinemas e primeiro cinema. Os primeiros realizadores. Griffith, a sistematização da linguagem e da narrativa cinematográfica. A formação de Hollywood e o cinema social americano. Vanguardas cinematográficas: cinema soviético, expressionismo alemão, surrealismo, avant-garde francesa. O cinema sonoro. O cinema clássico e seus gêneros. Cidadão Kane e o nascimento do cinema moderno. Cinema brasileiro nos anos 40 e 50: Humberto Mauro, Vera Cruz, Atlântida e Cinédia. Neo-realismo italiano. Cinemas novos: Nouvelle Vague, cinema independente americano, novo cinema alemão. Cinema brasileiro nos anos 60, 70 e 80: , Cinema novo, cinema marginal, pornochanchada e outros.O cinema americano nos anos 70. Cinema eletrônico dos anos 80."
+    },
+    {
+      "code": "AID10514",
+      "name": "Atelier de Fotografia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Design",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Projetos individuais de produção fotográfica: elaboração e execução. Aspectos teóricos e formais. Pesquisa histórica, teórica e conceitual. Temas avançados em Fotografia."
+    },
+    {
+      "code": "DTA06304",
+      "name": "História da Arte no Brasil",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Teoria da Arte e Música",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Expressão plástica do indígena brasileiro. A arte no Brasil e no Espírito Santo no período colonial. Séculos XVI, XVII, XVIII. O século XIX e o Academismo. Século XX. Do Modernismo à Arte Brasileira Contemporânea."
+    },
+    {
+      "code": "FIL00428",
+      "name": "Introdução a Filosofia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Filosofia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "O que é Filosofia. As questões centrais da tradição filosófica. Análise filosófica do mundo atual. Filosofia e conhecimento. Filosofia contemporânea. Temas de Filosofia para formação acadêmica específica do curso."
+    },
+    {
+      "code": "BIB10086",
+      "name": "Tecnologia da Informação I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Biblioteconomia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 0,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Terminologia básica, arquitetura de computadores, sistemas operacionais, arquivos e banco de dados. Programas de apoio, aplicativos. Noções básicas de redes e comunicação de dados."
+    },
+    {
+      "code": "BIB03888",
+      "name": "Normalizacao da Informação",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Biblioteconomia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Histórico e conceituação da documentação. Organismos nacionais e internacionais de normalização. Normalização: importância e aplicação das normas de documentação da ABNT."
+    },
+    {
+      "code": "BIB03895",
+      "name": "Editoracao",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Biblioteconomia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceitos de Editora e Editoração. Visão de conjunto dos aspectos culturais, industriais e comerciais da atividade editorial. A produção da informação. Como se edita o livro: ISBN, Depósito Legal, Leis de Incentivo Cultural. Política editorial brasileira. Publicidade e venda dos livros. Reprodução de documentos. Direitos autorais."
+    },
+    {
+      "code": "BIB03890",
+      "name": "Evolucao dos Registros do Conhecimento",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Biblioteconomia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Visão geral da história da produção e dos registros de conhecimento como reflexo da história da civilização. A produção dos suportes para registro, guarda, preservação e disseminação do conhecimento."
+    },
+    {
+      "code": "ARV12969",
+      "name": "A Comunicação Pública: Mídias Sociais e Terceiro Setor",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Processos de comunicação institucional e atuação integrada às redes sociais. A Comunicação e a mundialização. Tendências contemporâneas das abordagens sociológicas das novas mídias. O terceiro setor. A cibercultura e a sociedade em rede na formação de projetos colaborativos."
+    },
+    {
+      "code": "ARV12970",
+      "name": "Pesquisa de Opinião: Método e Função",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução aos conceitos de pesquisa de opinião pública, a formação do público, técnicas de pesquisa de opinião pública. A Comunicação e seu papel na formação da opinião pública, instrumentos de pesquisa, institutos de pesquisa."
+    },
+    {
+      "code": "ARV12967",
+      "name": "Ciências de Dados",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Metodologias e técnicas da ciência de dados para armazenamento, análise, tratamento, acessibilidade e visualização de dados."
+    },
+    {
+      "code": "ARV12966",
+      "name": "Arquitetura da Informação",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Fundamentos em Arquitetura da Informação e Usabilidade. Técnicas de avaliação de interfaces e avaliação da experiência do usuário. Organização e classificaçãode informações. Taxonomia, folksonomia e sistemas de navegação e recuperação de informações."
+    },
+    {
+      "code": "ARV13049",
+      "name": "Sistemas Gerenciadores de Bancos de Dados (Sgdb)",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 15,
+        "laboratorio": 15,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceitos de Banco de Dados. Modelagem de Banco de Dados Relacional. Construção e manipulação de Bancos de Dados Relacional."
+    },
+    {
+      "code": "ARV12946",
+      "name": "Estudos Métricos da Informação",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Arquivologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A Ciência e a produção do conhecimento científico. Avaliação da produção científica e tecnológica a partir dos fundamentos da bibliometria, cientometria, infometria, webometria, altmetria e patentometria."
+    },
+    {
+      "code": "DAV13883",
+      "name": "Poéticas Digitais",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Campo de estudo prático-teórico sobre práticas artísticas em mídias digitais, considerando a criação de obras, por intermédio de software e hardware. Reflexão sobre o impacto das mídias digitais no campo das artes e sua influência na percepção/concepção da realidade e nas relações sociais. Desenvolvimento de projetos experimentais que lidem com o digital."
+    },
+    {
+      "code": "DAV13892",
+      "name": "Estamparia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conhecimento da história do tingimento têxtil e estamparia. Apresentação de suas respectivas técnicas artesanais. Elaboração e aplicação de padronagens decorativas"
+    },
+    {
+      "code": "DAV13899",
+      "name": "Arte e Cinema",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Reflexão teórico-prática sobre a relação entre os campos da arte e do cinema, abordando conexões, usos e deslocamentos do dispositivo cinematográfico no território da arte. Análise de experiências fílmicas no espaço artístico (e/ou de experiências artísticas no espaço cinematográfico), a partir de uma visão crítica de aspectos textuais, sonoros, imagéticos e espaciais. Desenvolvimento de projetos artísticos que lidem criticamente com a relação entre arte e cinema na contemporaneidade."
+    },
+    {
+      "code": "DDI15296",
+      "name": "Arte e Espaço Público I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estudo das relações entre arte e o círculo privado do sujeito e a esfera pública da cidade. Produção plástica e experimentações na paisagem urbana e nos espaços públicos ampliados. Estudos teóricos do monumento a Arte Pública. Arte pública brasileira no contexto latinoamericano."
+    },
+    {
+      "code": "DAV13885",
+      "name": "Desenho e Figura Humana",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 60,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A figura humana na arte: aspectos técnicos, formais e conceituais. Abordagem da figura humana pelo desenho. O estudo analítico da figura humana: estrutura, proporções e modelado. Os cânones e as concepções do humano."
+    },
+    {
+      "code": "GEM09962",
+      "name": "Design de Jóias II",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 0,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Precaução e Procedimentos Gerais de Higiene e Segurança do Trabalho. Conhecimento dos Equipamentos, Ferramentas Básicas, Materiais e insumos do laboratório de Ourivesaria e Montagem de Joias, Utilização, Manuseio e Manutenção. Conceitos gerais. Conhecimento Teórico e Prático dos principais processos de fabricação Artesanais e Industriais utilizados no Setor Joalheiro aplicado no Design de Joias. Capacitação do aluno na utilização das Matérias Primas Fundamental no setor Joalheiro. Processos de Fabricação visando a Experimentação de novas linguagens no adorno pessoal e peças decorativas. Diversas técnicas e possibilidades de representação e ilustração de Joias. Técnicas Especiais. Produção em série, Solda, Fundição, Laminação, Trefilação, Acabamento, Modelagem em Cera, Truquel, Cravação, Mokumê, Titânio, Força e Montagem. Comercialização e Marketing Pessoal."
+    },
+    {
+      "code": "GEM06975",
+      "name": "Design de Jóias I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Fundamentos do design, conceito de joia, conhecimento teórico dos principais processos de criação de joias; História da joalheria, a contribuição da cultura negra na joalheria brasileira: conhecimento na mineração e nas técnicas de fundição dos metais; contribuição da cultura indígena na joalheria brasileira: o uso de adornos típicos. Desenho: forma, proporção, perspectiva, profundidade, volume e cor; desenho técnico de anéis, braceletes, pingentes, brincos, correntes e pulseiras."
+    },
+    {
+      "code": "GEM06977",
+      "name": "Análise de Custos Aplicada à Gemologia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução à Custos. Separção entre custos e despesas. Custos fixos e variáveis. Custos Diretos e Indiretos. Margem de Contribuição. Custos para tomada de decisão. Apuração de custos nas empresas de gemas e jóias. Tributos aplicados às empresas de gemas e jóias."
+    },
+    {
+      "code": "DIS10289",
+      "name": "LIBRAS – Língua Brasileira de Sinais",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Educação Integrada em Saúde",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "A língua de sinais. A representação social dos surdos. A cultura surda. A identidade surda. Sinais básicos na conversação. Inclusão, consciência política, diversidade, fortalecimento de identidade e de direitos."
+    },
+    {
+      "code": "GEM10777",
+      "name": "Inovação e Competitividade em Gemas e Jóias",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Tecnologia, Invenção, Inovação e Difusão. Conceitos. Paradigmas tecnológicos, Sistemas de Inovação. Inovação e Competitividade; Alianças tecnológicas (GIA, DNPM, MCT-CETEM, FINEP...); Segredo Industrial; Marcas e Patentes; Prospecção Tecnológica; Inovações Tecnológicas de fronteira em Gemas e Jóias: nanotecnologia."
+    },
+    {
+      "code": "GEM10226",
+      "name": "Ourivesaria e Técnicas em Montagem de Jóias",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 30,
+        "exercicios": 0,
+        "laboratorio": 30,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Precaução e Procedimentos Gerais de Higiene e Segurança do Trabalho. Conhecimento dos Equipamentos, Ferramentas Básicas, Materiais e insumos do laboratório de Ourivesaria e Montagem de Joias, Utilização, Manuseio e Manutenção. Conceitos gerais. Conhecimento Teórico e Prático dos principais processos de fabricação Artesanais e Industriais utilizados no Setor Joalheiro aplicado no Design de Joias. Capacitação do aluno na utilização das Matérias Primas Fundamental no setor Joalheiro. Processos de Fabricação visando a Experimentação de novas linguagens no adorno pessoal e peças decorativas. Diversas técnicas e possibilidades de representação e ilustração de Joias. Técnicas Especiais. Produção em série, Solda, Fundição, Laminação, Trefilação, Acabamento, Modelagem em Cera, Truquel, Cravação, Mokumê, Titânio, Força e Montagem. Comercialização e Marketing Pessoal."
+    },
+    {
+      "code": "GEM10465",
+      "name": "Gestão Estratégica de Cadeias Produtivas",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Gemologia",
+      "credits": 3,
+      "hours": 60,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Estratégia: entendimento através de 3 temáticas e mensagem; o planejamento estratégico apoiado pelo sistema gerencial Balanced Scored Card; o desenvolvimento da gestão através de mapas estratégicos; o entendimento da cadeia produtiva mediante redes organizacionais; estratégia de arranjos produtivos."
+    },
+    {
+      "code": "COS04945",
+      "name": "História dos Sistemas de Comunicação no Brasil",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Comunicação Social",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "As condições históricas do surgimento e da formação de um público leitor, do século XVI ao XVIII. O surgimento da imprensa, do rádio, da TV e do cinema e seus contextos. Os meios de comunicação no Brasil. História da imprensa e da Publicidade e Propaganda. O domínio da censura sobre a informação no Brasil: 1500-1822. A mídia e os jornalistas no processo da independência política do Brasil, na queda do Império e na campanha republicana, a irreverência dos pasquins. A imprensa e o rádio, da República Velha até o Estado Novo: a presença censória do Estado. A mídia e os jornalistas dos anos 50 aos 60: a constituição de um mercado de trabalho e a ação política e social. O movimento de 64: as opções ideológicas da categoria. O período de 68 aos anos 80: as censuras e as resistências ao arbítrio. A formação do jornalista e do publicitário no Brasil: das redações e associações às escolas e aos sindicatos. A mídia e os perfis profissionais contemporâneos."
+    },
+    {
+      "code": "EPR12775",
+      "name": "Gestão Estratégica Empresarial",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "PLANEJAMENTO: FERRAMENTAS E TÉCNICAS. O QUE É PLANEJAMENTO ESTRATÉGICO: QUANDO, COMO, POR QUE, E PARA QUE FAZER PLANEJAMENTO ESTRATÉGICO. MÉTODOS DE PLANEJAMENTO: ANALISE AMBIENTAL E O MODELO DAS 5 FORÇAS DE MICHAEL PORTER. ESTRATÉGIAS DE COMPETIÇÃO E POSICIONAMENTO COMPETITIVO. MISSÃO, VISÃO E VALORES. MATRIZ DE PRODUTOS E MERCADOS. AUXÍLIO À DECISÃO ATRAVÉS DE ÁRVORES DE DECISÃO E UTILIDADE CONJUNTA. OBJETIVOS ESTRATÉGICOS. PLANOS ESTRATÉGICOS. PLANEJAMENTO DE IMPLANTAÇÃO DO PLANEJAMENTO ESTRATÉGICO. FATORES CRÍTICOS DE SUCESSO. VANTAGEM COMPETITIVA. MEDINDO E GERENCIANDO A ESTRATÉGIA: O BSC."
+    },
+    {
+      "code": "EPR12793",
+      "name": "Engenharia de Produto",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "CONCEITUAÇÃO DO PROJETO (PROJETAÇÃO). METODOLOGIAS E PROCESSOS DE PROJETOS. FORMAS DE REPRESENTAÇÃO DE PROJETO. CICLO DE VIDA DO PRODUTO. PLANEJAMENTO E ADMINISTRAÇÃO DO PROJETO. QUALIDADE DO PROJETO. DESENVOLVIMENTO DE PROJETOS DE EQUIPE. VISÃO GERAL DO DETALHAMENTO DO PROJETO. CONSTRUÇÃO DE PROTÓTIPOS. TESTES DE DESEMPENHO."
+    },
+    {
+      "code": "EPR12786",
+      "name": "Introdução à Economia",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Ciência econômica, pluralismo e as diversas escolas de pensamento econômico. Ciência econômica nos dias atuais. Conceitos básicos. Introdução à microeconomia: produção e preços. O funcionamento das empresas. Mercados e concorrência. Macroeconomia: a mensuração das variáveis econômicas no Brasil. Produto, crescimento econômico e desenvolvimento econômico. A questão do emprego e a distribuição da renda. Noções de Direitos Humanos e Cidadania em Economia. Moeda, crédito e bancos. Noções básicas sobre mercado financeiro. Inflação. Taxa de câmbio e relações com o comércio exterior. Setor público, déficit e dívida pública. Principais autores e escolas de pensamento econômico. O papel do economista perante a sociedade."
+    },
+    {
+      "code": "EPR12784",
+      "name": "Organização do Trabalho e Produção",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "O fenômeno da produção. Os produtos/serviços. Sistemas de produção. Capacidade e produtividade. Introdução ao PCP. Administração de materiais. Controles de produção. just in time e Sistema Toyota de Produção."
+    },
+    {
+      "code": "EPR12801",
+      "name": "Processos Produtivos em Engenharia de Produção",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 4,
+      "hours": 60,
+      "distribution": {
+        "teorica": 60,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Gestão da produção e o seu papel estratégico; Objetivos e estratégias de operações; Tipos de processos em manufaturas (lotes, massa, projeto, etc.) e operações em serviços (serviços profissionais, de massa, etc); Projeto de produtos e redes de operações produtivas; Análise, Gestão e Mapeamento de processos; Localização de instalações e arranjo físico (Layout); Indicadores produtivos; Sistemas de produção (Sistema de produção enxuta, Sistema Toyota de produção, Just in time e Kanban);"
+    },
+    {
+      "code": "EPR12777",
+      "name": "Metodologia da Pesquisa I",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 1,
+      "hours": 30,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 15,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceitos introdutórios sobre ciência e pesquisa. Pesquisa bibliográfica. Redação técnica. Formatação de trabalhos segundo normas técnicas. Planejamento de projeto de pesquisa. Os temas dos processos devem ser inseridos nas temáticas relacionadas ao contexto do curso, além de abordar transversalmente aspectos econômicos, ético-raciais, direitos humanos, cidadania e socioambientais."
+    },
+    {
+      "code": "EPR07951",
+      "name": "Gestão da Inovação Tecnológica",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Engenharia de Produção",
+      "credits": 3,
+      "hours": 45,
+      "distribution": {
+        "teorica": 45,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 300,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Conceitos básicos: Economia, sociedade e tecnologia. Técnica e ciência como ideologia. Modelos de acesso, recursos físicos e digitais.Tecnologia, comunidades e instituições. . O processo de inovação tecnológica. A inovação organizacional. O processo de produção e transferência do conhecimento. Estratégias de inovação. A relação universidade-empresa. Avaliação de tecnologias e de mercados para novas tecnologias. Apropriação dos ganhos com inovação: Planejamento de produtos e projetos de inovação. A inclusão da variável ambiental nas estratégias empresariais e no desenvolvimento de novos produtos, processos, serviços e negócios. . Estratégias de financiamento para a inovação. Alianças. Formas organizacionais para a inovação."
+    },
+    {
+      "code": "DAV04967",
+      "name": "Restauração",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Evolução histórica dos conceitos de preservação, conservação e restauração; política de preservação cultural a nível mundial e nacional; a legislação de proteção, suas bases e níveis de aplicabilidade; reconhecimento e diagnóstico dos tipos de degradação; medidas preventivas e tratamento; intervenções de restauro; seminários: interdisciplinares sobre tópicos especializados."
+    },
+    {
+      "code": "DAV13862",
+      "name": "Tridimensional",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 0,
+        "laboratorio": 45,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Introdução às configurações espaciais. Práticas tridimensionais com materiais, técnicas e conceitos que introduzem ao campo das linguagens espaciais."
+    },
+    {
+      "code": "DAV04986",
+      "name": "Tópicos Especiais",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Proposta de reflexão e aprofundamento no campo das áreas, definida a cada semestre letivo."
+    },
+    {
+      "code": "DAV04971",
+      "name": "Desenho V",
+      "block": "transversal",
+      "mandatory": false,
+      "recommendedPeriod": null,
+      "department": "Departamento de Artes Visuais",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 15,
+        "exercicios": 45,
+        "laboratorio": 0,
+        "extensao": 0
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": null,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Reflexões em desenho, enfocando as relações entre autonomia e limites disciplinares. A inserção do desenho no sistema da arte e nas discussões sobre a contemporaneidade. Noções acerca de espacialidade, temporalidade, gestualidade, indicialidade, registro e autorreferência. Concepção de poéticas individuais."
+    },
+    {
+      "code": "FTA15302",
+      "name": "Projeto Integrado à Comunidade 1",
+      "block": "extensao_pic",
+      "mandatory": true,
+      "recommendedPeriod": 5,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 60
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1140,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Prática supervisionada de projetos de design, voltada ao estudante sem experiência prévia em atividades extensionistas. As práticas das quais trata esta ementa serão realizadas obrigatoriamente junto à comunidade externa, ou a ela direcionada, em situações de projeto prospectadas pelos docentes do Departamento de Desenho Industrial e aprovadas pela Câmara Departamental. Os Projetos Integrados à Comunidade dos quais trata esta ementa poderão abranger as diversas modalidades do design, elencadas a seguir, de modo isolado ou combinado: programação visual, produção gráfica, embalagens, design digital, vídeo, design de serviços, expografia etc.; análises de produtos, sistemas ou serviços, em seus aspectos construtivos, técnico-funcionais, ambientais, ergonômicos, socioeconômicos, estéticosemiótico- informacionais e demais aspectos pertinentes."
+    },
+    {
+      "code": "FTA15303",
+      "name": "Projeto Integrado à Comunidade 2",
+      "block": "extensao_pic",
+      "mandatory": true,
+      "recommendedPeriod": 6,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 60
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1320,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Prática supervisionada de projetos de design, voltada ao estudante iniciado atividades extensionistas. As práticas das quais trata esta ementa serão realizadas obrigatoriamente junto à comunidade externa, ou a ela direcionada, em situações de projeto prospectadas pelos docentes do Departamento de Desenho Industrial e aprovadas pela Câmara Departamental. Os Projetos Integrados à Comunidade dos quais trata esta ementa poderão abranger as diversas modalidades do design, elencadas a seguir, de modo isolado ou combinado: programação visual, produção gráfica, embalagens, design digital, vídeo, design de serviços, expografia etc.; análises de produtos, sistemas ou serviços, em seus aspectos construtivos, técnico-funcionais, ambientais, ergonômicos, socioeconômicos, estético-semiótico- informacionais e demais aspectos pertinentes."
+    },
+    {
+      "code": "FTA15304",
+      "name": "Projeto Integrado à Comunidade 3",
+      "block": "extensao_pic",
+      "mandatory": true,
+      "recommendedPeriod": 7,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 60
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1560,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Prática supervisionada de projetos de design, voltada ao estudante em nível intermediário em atividades extensionistas. Os Projetos Integrados à Comunidade dos quais trata esta ementa serão realizadas obrigatoriamente junto à comunidade externa, ou a ela direcionada, e poderão abranger as diversas modalidades do design de modo isolado ou combinado (programação visual, produção gráfica, embalagens, design digital, vídeo, design de serviços, expografia etc.) e/ou análises de produtos, sistemas ou serviços, em seus aspectos construtivos, técnicofuncionais, ambientais, ergonômicos, socioeconômicos, estético-semiótico-informacionais e demais aspectos pertinentes."
+    },
+    {
+      "code": "FTA15305",
+      "name": "Projeto Integrado à Comunidade 4",
+      "block": "extensao_pic",
+      "mandatory": true,
+      "recommendedPeriod": 8,
+      "department": "Departamento de Design",
+      "credits": 2,
+      "hours": 60,
+      "distribution": {
+        "teorica": 0,
+        "exercicios": 0,
+        "laboratorio": 0,
+        "extensao": 60
+      },
+      "prerequisiteCodes": [],
+      "prerequisiteHours": 1740,
+      "axisId": null,
+      "axisOrigin": null,
+      "ementa": "Prática supervisionada de projetos de design, voltada ao estudante em nível avançado em atividades extensionistas. As práticas das quais trata esta ementa serão realizadas obrigatoriamente junto à comunidade externa, ou a ela direcionada, em situações de projeto prospectadas pelos docentes do Departamento de Desenho Industrial e aprovadas pela Câmara Departamental. Os Projetos Integrados à Comunidade dos quais trata esta ementa poderão abranger as diversas modalidades do design, elencadas a seguir, de modo isolado ou combinado: programação visual, produção gráfica, embalagens, design digital, vídeo, design de serviços, expografia etc.; análises de produtos, sistemas ou serviços, em seus aspectos construtivos, técnico-funcionais, ambientais, ergonômicos, socioeconômicos, estéticosemiótico- informacionais e demais aspectos pertinentes."
+    }
+  ]
+}

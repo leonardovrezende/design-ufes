@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F6F2;
+    color: #141413;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp Swiss hatched pattern for "planejada" progress segments */
+.bg-planned-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #1D4ED8,
+    #1D4ED8 3px,
+    #60A5FA 3px,
+    #60A5FA 6px
+  );
+}
+
+/* Subtle custom scrollbars for editorial panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1EFEA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8C4BA;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8A857C;
+}
